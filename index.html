@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdelrhman Osama Fathi | Frontend Developer</title>
+    <meta name="description" content="Portfolio of Abdelrhman Osama Fathi, a passionate Frontend Developer specializing in modern, responsive web applications.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Decorative Blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Header Navigation -->
+    <header class="glass-header">
+        <nav class="container">
+            <a href="#" class="logo">A.Osama</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                <i class="fas fa-sun"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero container reveal">
+            <div class="hero-content">
+                <span class="greeting">Hello, I am</span>
+                <h1 class="name">Abdelrhman Osama <span class="highlight">Fathi</span></h1>
+                <h2 class="title">Frontend Developer</h2>
+                <p class="intro">
+                    Passionate about building modern, responsive, and user-friendly web applications. I turn complex problems into beautiful, intuitive interface designs.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View My Projects <i class="fas fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="glass-card hero-card">
+                    <div class="code-snippet">
+                        <div class="dots"><span></span><span></span><span></span></div>
+                        <pre><code><span class="keyword">const</span> developer <span class="operator">=</span> {
+  <span class="property">name</span>: <span class="string">'Abdelrhman'</span>,
+  <span class="property">role</span>: <span class="string">'Frontend Dev'</span>,
+  <span class="property">skills</span>: [<span class="string">'HTML'</span>, <span class="string">'CSS'</span>, <span class="string">'JS'</span>, <span class="string">'React'</span>],
+  <span class="property">passion</span>: <span class="string">'Clean UI/UX'</span>,
+  <span class="property">isAvailable</span>: <span class="keyword">true</span>
+};</code></pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about container reveal">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="line"></div>
+            </div>
+            <div class="about-content glass-card">
+                <p>
+                    I am a <strong>Frontend Developer</strong> focused on creating clean UI and interactive user experiences using HTML, CSS, and JavaScript. I bridge the gap between design and technical implementation, taking an active role on both sides and defining how the application looks as well as how it works.
+                </p>
+                <p>
+                    My goal is to always build products that provide pixel-perfect, performant experiences. I enjoy turning complex problems into simple, beautiful and intuitive designs.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills container reveal">
+            <div class="section-header">
+                <h2>My Skills</h2>
+                <div class="line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card glass-card">
+                    <i class="fab fa-html5 skill-icon" style="color: #E34F26;"></i>
+                    <h3>HTML5</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fab fa-css3-alt skill-icon" style="color: #1572B6;"></i>
+                    <h3>CSS3</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fab fa-js skill-icon" style="color: #F7DF1E;"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fab fa-react skill-icon" style="color: #61DAFB;"></i>
+                    <h3>React.js</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fas fa-mobile-alt skill-icon" style="color: #00d8ff;"></i>
+                    <h3>Responsive Design</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fab fa-git-alt skill-icon" style="color: #F05032;"></i>
+                    <h3>Git</h3>
+                </div>
+                <div class="skill-card glass-card">
+                    <i class="fab fa-github skill-icon" style="color: var(--text-color);"></i>
+                    <h3>GitHub</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects container reveal">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <div class="line"></div>
+            </div>
+            
+            <div id="projects-container" class="projects-grid">
+                <!-- Projects will be injected here via JS -->
+            </div>
+            
+            <!-- Loading State -->
+            <div id="loading-state" class="loading-state">
+                <div class="spinner"></div>
+                <p>Fetching projects from GitHub...</p>
+            </div>
+            
+            <!-- Error State -->
+            <div id="error-state" class="error-state hidden">
+                <i class="fas fa-exclamation-triangle"></i>
+                <p>Failed to load projects. Please try again later.</p>
+                <button id="retry-btn" class="btn btn-outline">Retry</button>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact container reveal">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <div class="line"></div>
+            </div>
+            <div class="contact-content glass-card">
+                <p class="contact-text">I'm currently open to new opportunities. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                
+                <div class="contact-info">
+                    <a href="#" class="contact-item" id="email-link">
+                        <div class="icon-wrapper"><i class="fas fa-envelope"></i></div>
+                        <span>Loading email...</span>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="contact-item" id="github-link">
+                        <div class="icon-wrapper"><i class="fab fa-github"></i></div>
+                        <span>Loading GitHub...</span>
+                    </a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" class="contact-item" id="linkedin-link">
+                        <div class="icon-wrapper"><i class="fab fa-linkedin-in"></i></div>
+                        <span>Loading LinkedIn...</span>
+                    </a>
+                </div>
+                
+                <a href="#" class="btn btn-primary btn-large" id="say-hello-btn">Say Hello</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Abdelrhman Osama Fathi. Built with HTML, CSS & JS.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
